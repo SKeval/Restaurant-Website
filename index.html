@@ -92,6 +92,18 @@
             display: inline-block;
         }
 
+        .beaver-icon {
+            font-size: clamp(3rem, 8vw, 6rem);
+            display: block;
+            margin-bottom: 1rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
         .logo::after {
             content: '';
             position: absolute;
@@ -499,6 +511,7 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
+            <div class="beaver-icon">🦫</div>
             <h1 class="logo">BOBER</h1>
             <p class="tagline">Sushi · Blinchiki · Bowls</p>
             <a href="#menu" class="cta-button">Entdecke Unsere Speisekarte</a>
@@ -895,6 +908,7 @@
     <!-- Footer -->
     <footer>
         <div class="container">
+            <div class="beaver-icon" style="font-size: 4rem; animation: none;">🦫</div>
             <div class="footer-logo">BOBER</div>
             <p>Eine Fusion aus Tradition und Innovation</p>
             <div class="social-links">
